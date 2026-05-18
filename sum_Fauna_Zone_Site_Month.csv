@@ -1,0 +1,32 @@
+"Fauna","Zone","Site","Month","N_ind_total"
+"endofauna","Zone 1","Buenos Aires","25-Jun",1
+"endofauna","Zone 1","Buenos Aires","25-Mar",1
+"endofauna","Zone 1","Tronco","25-Jun",2
+"endofauna","Zone 2","Buenos Aires","25-Mar",9
+"endofauna","Zone 2","Tronco","25-Jun",2
+"endofauna","Zone 2","Tronco","25-Mar",5
+"endofauna","Zone 3","Buenos Aires","25-Jun",2
+"endofauna","Zone 3","Buenos Aires","25-Mar",7
+"endofauna","Zone 3","Tronco","25-Mar",1
+"epifauna","Zone 1","Buenos Aires","25-Jun",42
+"epifauna","Zone 1","Buenos Aires","25-Mar",62
+"epifauna","Zone 1","Buenos Aires","25-Sep",26
+"epifauna","Zone 1","Irinema","25-Jun",3
+"epifauna","Zone 1","Irinema","25-Mar",47
+"epifauna","Zone 1","Tronco","25-Jun",150
+"epifauna","Zone 1","Tronco","25-Mar",136
+"epifauna","Zone 1","Tronco","25-Sep",82
+"epifauna","Zone 2","Buenos Aires","25-Jun",46
+"epifauna","Zone 2","Buenos Aires","25-Mar",27
+"epifauna","Zone 2","Buenos Aires","25-Sep",6
+"epifauna","Zone 2","Irinema","25-Jun",39
+"epifauna","Zone 2","Irinema","25-Mar",28
+"epifauna","Zone 2","Tronco","25-Jun",246
+"epifauna","Zone 2","Tronco","25-Mar",248
+"epifauna","Zone 2","Tronco","25-Sep",31
+"epifauna","Zone 3","Buenos Aires","25-Mar",62
+"epifauna","Zone 3","Buenos Aires","25-Sep",1
+"epifauna","Zone 3","Irinema","25-Jun",30
+"epifauna","Zone 3","Irinema","25-Mar",21
+"epifauna","Zone 3","Tronco","25-Mar",358
+"epifauna","Zone 3","Tronco","25-Sep",3

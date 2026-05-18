@@ -1,0 +1,33 @@
+"Fauna","Zone","Site","Familia","N_ind_total"
+"endofauna","Zone 1","Buenos Aires","Ellobidae",1
+"endofauna","Zone 1","Buenos Aires","Lucinidae",1
+"endofauna","Zone 1","Tronco","Ellobidae",2
+"endofauna","Zone 2","Buenos Aires","Assimineidae",3
+"endofauna","Zone 2","Buenos Aires","Ellobidae",4
+"endofauna","Zone 2","Buenos Aires","Rissoellidae",1
+"endofauna","Zone 2","Buenos Aires","Tricoliidae",1
+"endofauna","Zone 2","Tronco","Ellobidae",7
+"endofauna","Zone 3","Buenos Aires","Assimineidae",3
+"endofauna","Zone 3","Buenos Aires","Ellobidae",5
+"endofauna","Zone 3","Buenos Aires","Littorinidae",1
+"endofauna","Zone 3","Tronco","Cyrenoidae",1
+"epifauna","Zone 1","Buenos Aires","Ellobidae",10
+"epifauna","Zone 1","Buenos Aires","Littorinidae",75
+"epifauna","Zone 1","Buenos Aires","Thaididae",45
+"epifauna","Zone 1","Irinema","Ellobidae",8
+"epifauna","Zone 1","Irinema","Littorinidae",42
+"epifauna","Zone 1","Tronco","Ellobidae",8
+"epifauna","Zone 1","Tronco","Littorinidae",203
+"epifauna","Zone 1","Tronco","Thaididae",157
+"epifauna","Zone 2","Buenos Aires","Ellobidae",15
+"epifauna","Zone 2","Buenos Aires","Littorinidae",62
+"epifauna","Zone 2","Buenos Aires","Thaididae",2
+"epifauna","Zone 2","Irinema","Ellobidae",1
+"epifauna","Zone 2","Irinema","Littorinidae",66
+"epifauna","Zone 2","Tronco","Ellobidae",372
+"epifauna","Zone 2","Tronco","Littorinidae",150
+"epifauna","Zone 2","Tronco","Thaididae",3
+"epifauna","Zone 3","Buenos Aires","Ellobidae",4
+"epifauna","Zone 3","Buenos Aires","Littorinidae",59
+"epifauna","Zone 3","Irinema","Littorinidae",51
+"epifauna","Zone 3","Tronco","Ellobidae",361

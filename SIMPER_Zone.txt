@@ -1,0 +1,15 @@
+[1] "=== SIMPER: Zone ==="
+cumulative contributions of most influential species:
+
+$`Zone 1_Zone 2`
+Littoraria anguilifera        Melampus coffea 
+             0.4125125              0.7326494 
+
+$`Zone 1_Zone 3`
+Littoraria anguilifera      Thaisela coronata 
+             0.4844414              0.7563485 
+
+$`Zone 2_Zone 3`
+       Melampus coffea Littoraria anguilifera 
+             0.4788201              0.9555972 
+

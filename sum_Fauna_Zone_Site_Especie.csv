@@ -1,0 +1,35 @@
+"Fauna","Zone","Site","Especie","N_ind_total"
+"endofauna","Zone 1","Buenos Aires","Lucina pectinata",1
+"endofauna","Zone 1","Buenos Aires","Melampus coffea",1
+"endofauna","Zone 1","Tronco","Ellobium pelucens",1
+"endofauna","Zone 1","Tronco","Melampus coffea",1
+"endofauna","Zone 2","Buenos Aires","Assiminea succinea",3
+"endofauna","Zone 2","Buenos Aires","Melampus coffea",4
+"endofauna","Zone 2","Buenos Aires","Rissoellidae sp.",1
+"endofauna","Zone 2","Buenos Aires","Tricoliidae",1
+"endofauna","Zone 2","Tronco","Melampus coffea",7
+"endofauna","Zone 3","Buenos Aires","Assiminea succinea",3
+"endofauna","Zone 3","Buenos Aires","Blauneria heteroclita",1
+"endofauna","Zone 3","Buenos Aires","Littoraria sp.",1
+"endofauna","Zone 3","Buenos Aires","Melampus coffea",4
+"endofauna","Zone 3","Tronco","Cyrenoida sp.",1
+"epifauna","Zone 1","Buenos Aires","Littoraria anguilifera",75
+"epifauna","Zone 1","Buenos Aires","Melampus coffea",10
+"epifauna","Zone 1","Buenos Aires","Thaisela coronata",45
+"epifauna","Zone 1","Irinema","Littoraria anguilifera",42
+"epifauna","Zone 1","Irinema","Melampus coffea",8
+"epifauna","Zone 1","Tronco","Littoraria anguilifera",203
+"epifauna","Zone 1","Tronco","Melampus coffea",8
+"epifauna","Zone 1","Tronco","Thaisela coronata",157
+"epifauna","Zone 2","Buenos Aires","Littoraria anguilifera",62
+"epifauna","Zone 2","Buenos Aires","Melampus coffea",15
+"epifauna","Zone 2","Buenos Aires","Thaisela coronata",2
+"epifauna","Zone 2","Irinema","Littoraria anguilifera",66
+"epifauna","Zone 2","Irinema","Melampus coffea",1
+"epifauna","Zone 2","Tronco","Littoraria anguilifera",150
+"epifauna","Zone 2","Tronco","Melampus coffea",372
+"epifauna","Zone 2","Tronco","Thaisela coronata",3
+"epifauna","Zone 3","Buenos Aires","Littoraria anguilifera",59
+"epifauna","Zone 3","Buenos Aires","Melampus coffea",4
+"epifauna","Zone 3","Irinema","Littoraria anguilifera",51
+"epifauna","Zone 3","Tronco","Melampus coffea",361
